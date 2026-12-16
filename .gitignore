@@ -1,0 +1,23 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Private: API key, and Merriam-Webster text (shared only under its API terms)
+.Renviron
+data/api_cache/mw_details.csv
+
+# Submission files, drafts and working files
+Project Deliverables/
+make_deliverables.ps1
+exploration/
+Books/
+data/clue_edits_for_review.csv
+*.html
+*.docx
+*.mp4
+~$*
+
+# Keep only the report PDF
+*.pdf
+!DSS 665 Final Project Report - Seboni.pdf
