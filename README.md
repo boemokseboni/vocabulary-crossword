@@ -4,6 +4,8 @@ An interactive vocabulary-building crossword game built entirely in R. The proje
 
 Easy, Medium and Hard puzzles share the same clues but use progressively rarer answers. For example, "a residence, dwelling or habitation" is answered by HOME on Easy, ABODE on Medium and DOMICILE on Hard. Every solved puzzle ends with a "learn the words" panel showing each answer's meaning, an example sentence, its origin and its first known use.
 
+**[Play it in your browser](https://boemokseboni.github.io/crossword/)** (runs with Shinylive; the first load takes about 20 to 40 seconds).
+
 Built by Boemo Seboni for DSS 665 (R Statistical Programming) at Saint Joseph's University. Portfolio: [boemokseboni.github.io](https://boemokseboni.github.io)
 
 ## What the project does
@@ -13,7 +15,7 @@ Built by Boemo Seboni for DSS 665 (R Statistical Programming) at Saint Joseph's 
 3. **Puzzle builder** (`Code/03_puzzle_builder.R`): chooses clues, places words on a criss-cross grid under five crossword rules, checks every grid independently, and prebuilds 500 puzzles.
 4. **The game** (`Code/04_app.R`): a Shiny app with checking, a word bank, hints, a timer with pause, and the learn panel.
 
-`Code/00_full_crossword.R` combines all four parts into one script that runs from start to finish.
+`Code/00_full_crossword.R` combines all four parts into one script that runs from start to finish. `app/` holds the browser version of the game (see `app/README.md`).
 
 ## How to run
 
