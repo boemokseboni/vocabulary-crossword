@@ -760,7 +760,7 @@ server <- function(input, output, session) {
       tags$p(class = "xw-credit",
              if (file.exists("www/mw-logo.png")) {
                tags$img(src = "mw-logo.png", alt = "Merriam-Webster",
-                        style = "height: 28px; vertical-align: middle; margin-right: 8px;")
+                        style = "height: 56px; vertical-align: middle; margin-right: 10px;")
              },
              "Word details from Merriam-Webster's Collegiate Dictionary (dictionaryapi.com).")
     )
