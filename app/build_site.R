@@ -77,7 +77,8 @@ cat("Prepared", nrow(learn), "learn-panel entries\n")
 
 # Only the app's own files go into the website
 unlink(site_dir, recursive = TRUE)
-shinylive::export(app_dir, site_dir)
+shinylive::export(app_dir, site_dir,
+                  template_params = list(title = "Vocabulary Crossword"))
 
 # The portfolio site is built with Jekyll, which skips files whose names start
 # with "_" or "." unless they are listed under include: in _config.yml
